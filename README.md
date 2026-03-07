@@ -1,43 +1,46 @@
-# Hi 👋 I'm MD Noorain
-
-💻 Aspiring Full Stack Developer  
-🚀 Learning Node.js and Web Development  
+<h1 align="center">Hi 👋, I'm MD Noorain</h1>
+<h3 align="center">Aspiring Full Stack Developer from India</h3>
 
 ---
 
-## 🚀 Skills
-- HTML
-- CSS
-- JavaScript
-- Node.js
-- Express.js
-- Git & GitHub
+### 🚀 About Me
+- 🌱 Currently learning **Node.js & Full Stack Development**
+- 💻 I love building web applications
+- 📫 Reach me: **engineermdnoorain@gmail.com**
 
 ---
 
-## 📂 Projects
+### 🛠️ Languages and Tools
 
-### Realtime Chat App
-https://github.com/engineermdnoorain-dev-l/realtime-chat-app
-
-### Social Media App
-https://github.com/engineermdnoorain-dev-l/CodeAlpha_social-media-app
-
-### Library API
-https://github.com/engineermdnoorain-dev-l/library-api
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,git,github,vscode" />
+</p>
 
 ---
 
-## 🌱 Currently Learning
-- Backend Development
-- REST APIs
-- Full Stack Web Development
+### 📊 GitHub Stats
+
+![Noorain's GitHub stats](https://github-readme-stats.vercel.app/api?username=engineermdnoorain-dev-l&show_icons=true&theme=tokyonight)
 
 ---
 
-## 🤝 Open Source Contribution
-Contributed to the **first-contributions** project.
+### 🔥 GitHub Streak
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=engineermdnoorain-dev-l&theme=tokyonight)
 
 ---
 
-⭐ Thanks for visiting my profile!
+### 📂 Featured Projects
+
+- Realtime Chat App  
+https://github.com/engineermdnoorain-dev-l/realtime-chat-app  
+
+- Social Media App  
+https://github.com/engineermdnoorain-dev-l/CodeAlpha_social-media-app  
+
+- Library API  
+https://github.com/engineermdnoorain-dev-l/library-api  
+
+---
+
+⭐ From [MD Noorain](https://github.com/engineermdnoorain-dev-l)
