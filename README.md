@@ -20,8 +20,7 @@
 
 ### 📊 GitHub Stats
 
-![Noorain's GitHub stats](https://github-readme-stats.vercel.app/api?username=engineermdnoorain-dev-l&show_icons=true&theme=tokyonight)
-
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=engineermdnoorain-dev-l&show_icons=true&theme=tokyonight)
 ---
 
 ### 🔥 GitHub Streak
